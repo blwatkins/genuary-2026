@@ -1,3 +1,6 @@
+> [!CAUTION]
+> # This repository has been archived.
+
 # Genuary 2026
 
 Projects, sketches, and experiments following prompts from [Genuary 2026](https://genuary.art/).
